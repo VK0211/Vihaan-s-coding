@@ -1,0 +1,5 @@
+print("Welcome to the world of coding!")
+print(5)
+print("I like reading\na lot")
+print(3,"Hello",5)
+print("Welcome to","Coding\n",end=" here")
